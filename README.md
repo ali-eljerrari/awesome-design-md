@@ -159,18 +159,23 @@ You can [request a DESIGN.md](https://getdesign.md/request) for specific website
 - [**Asana**](design-md/asana/DESIGN.md) - Work management. Monochrome white page, 102px light TWK Lausanne hero, black pill CTAs
 - [**Basecamp**](design-md/basecamp/DESIGN.md) - Project management. Document-like pages on rotating pastel canvases, yellow marker highlights
 - [**Cal.com**](https://getdesign.md/cal/design-md) - Open-source scheduling. Clean neutral UI, developer-oriented simplicity
+- [**Calendly**](design-md/calendly/DESIGN.md) - Scheduling. Warm off-white canvas, navy ink, gradient hero, Calendly Sans and Wulkan Text, very round tiles
 - [**Dropbox**](design-md/dropbox/DESIGN.md) - Cloud storage. Blue hero, warm coconut and graphite bands, Sharp Grotesk display, 16px outlined CTAs
 - [**Gamma**](design-md/gamma/DESIGN.md) - AI presentations. Starry navy night to bright sky gradients, rounded ES Build display type
 - [**GitBook**](design-md/gitbook/DESIGN.md) - Documentation platform. Paper-white pages, warm near-black pills, hot-orange headline highlight
+- [**Grammarly**](design-md/grammarly/DESIGN.md) - AI writing assistant. Clean white, deep teal-green CTAs and ROI band, matter 670 headlines, flat 6px buttons
+- [**HubSpot**](design-md/hubspot/DESIGN.md) - CRM platform. Warm cream canvas, light HubSpot Serif display, black 12px CTAs, peach and deep-teal bands
 - [**Intercom**](https://getdesign.md/intercom/design-md) - Customer messaging. Friendly blue palette, conversational UI patterns
 - [**Linear**](https://getdesign.md/linear.app/design-md) - Project management for engineers. Ultra-minimal, precise, purple accent
 - [**Loom**](design-md/loom/DESIGN.md) - Async video messaging. Crisp white paper, confident cobalt blue, pillowy rounded surfaces
+- [**Mailchimp**](design-md/mailchimp/DESIGN.md) - Email marketing. Means serif headlines, warm brown ink, Cavendish Yellow pill CTAs, mustard footer
 - [**Mintlify**](https://getdesign.md/mintlify/design-md) - Documentation platform. Clean, green-accented, reading-optimized
 - [**monday.com**](design-md/monday/DESIGN.md) - Work OS. Heavy Poppins display, electric-indigo CTA, multi-status accent palette
 - [**Notion**](https://getdesign.md/notion/design-md) - All-in-one workspace. Warm minimalism, serif headings, soft surfaces
 - [**Resend**](https://getdesign.md/resend/design-md) - Email API for developers. Minimal dark theme, monospace accents
 - [**SAP**](https://getdesign.md/sap/design-md) - Enterprise business software. White canvas, flat blue bands, application-frame chrome
 - [**Todoist**](design-md/todoist/DESIGN.md) - Task manager. Warm off-white page, Graphik headlines, single tactile red action
+- [**Trello**](design-md/trello/DESIGN.md) - Visual task boards. Charlie type, Atlassian Blue 4.8px buttons, full-bleed blue band, navy ink
 - [**Zapier**](https://getdesign.md/zapier/design-md) - Automation platform. Warm orange, friendly illustration-driven
 
 ### Design & Creative Tools
