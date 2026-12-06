@@ -159,8 +159,8 @@ You can [request a DESIGN.md](https://getdesign.md/request) for specific website
 - [**Asana**](design-md/asana/DESIGN.md) - Work management. Monochrome white page, 102px light TWK Lausanne hero, black pill CTAs
 - [**Basecamp**](design-md/basecamp/DESIGN.md) - Project management. Document-like pages on rotating pastel canvases, yellow marker highlights
 - [**Cal.com**](https://getdesign.md/cal/design-md) - Open-source scheduling. Clean neutral UI, developer-oriented simplicity
-- [**Gamma**](design-md/gamma/DESIGN.md) - AI presentations. Starry navy night to bright sky gradients, rounded ES Build display type
 - [**Dropbox**](design-md/dropbox/DESIGN.md) - Cloud storage. Blue hero, warm coconut and graphite bands, Sharp Grotesk display, 16px outlined CTAs
+- [**Gamma**](design-md/gamma/DESIGN.md) - AI presentations. Starry navy night to bright sky gradients, rounded ES Build display type
 - [**GitBook**](design-md/gitbook/DESIGN.md) - Documentation platform. Paper-white pages, warm near-black pills, hot-orange headline highlight
 - [**Intercom**](https://getdesign.md/intercom/design-md) - Customer messaging. Friendly blue palette, conversational UI patterns
 - [**Linear**](https://getdesign.md/linear.app/design-md) - Project management for engineers. Ultra-minimal, precise, purple accent
