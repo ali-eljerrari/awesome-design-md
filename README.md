@@ -151,13 +151,16 @@ You can [request a DESIGN.md](https://getdesign.md/request) for specific website
 - [**Sentry**](https://getdesign.md/sentry/design-md) - Error monitoring. Dark dashboard, data-dense, pink-purple accent
 - [**Snowflake**](design-md/snowflake/DESIGN.md) - Data cloud. White and cool-grey bands, one sky-blue action color, heavy Texta display type
 - [**Supabase**](https://getdesign.md/supabase/design-md) - Open-source Firebase alternative. Dark emerald theme, code-first
+- [**Twilio**](design-md/twilio/DESIGN.md) - Communications APIs. Deep-navy canvas, Whitney SSm headlines, blue pill CTAs, red saved for brand and metrics
 
 ### Productivity & SaaS
 
 - [**Arc**](design-md/arc/DESIGN.md) - Web browser. Single-page farewell letter, handwritten signature band, soft Exposure serif
+- [**Asana**](design-md/asana/DESIGN.md) - Work management. Monochrome white page, 102px light TWK Lausanne hero, black pill CTAs
 - [**Basecamp**](design-md/basecamp/DESIGN.md) - Project management. Document-like pages on rotating pastel canvases, yellow marker highlights
 - [**Cal.com**](https://getdesign.md/cal/design-md) - Open-source scheduling. Clean neutral UI, developer-oriented simplicity
 - [**Gamma**](design-md/gamma/DESIGN.md) - AI presentations. Starry navy night to bright sky gradients, rounded ES Build display type
+- [**Dropbox**](design-md/dropbox/DESIGN.md) - Cloud storage. Blue hero, warm coconut and graphite bands, Sharp Grotesk display, 16px outlined CTAs
 - [**GitBook**](design-md/gitbook/DESIGN.md) - Documentation platform. Paper-white pages, warm near-black pills, hot-orange headline highlight
 - [**Intercom**](https://getdesign.md/intercom/design-md) - Customer messaging. Friendly blue palette, conversational UI patterns
 - [**Linear**](https://getdesign.md/linear.app/design-md) - Project management for engineers. Ultra-minimal, precise, purple accent
@@ -213,6 +216,8 @@ You can [request a DESIGN.md](https://getdesign.md/request) for specific website
 - [**Al Jazeera**](https://getdesign.md/aljazeera/design-md) - Global news network. Flat white paper, dense Roboto headlines, orange signature and live red
 - [**Apple**](https://getdesign.md/apple/design-md) - Consumer electronics. Premium white space, SF Pro, cinematic imagery
 - [**DJI**](https://getdesign.md/dji/design-md) - Drone and camera maker. Studio product tiles, engineering-blue pills, tight Open Sans
+- [**Discord**](design-md/discord/DESIGN.md) - Community chat. Starry indigo-to-blurple textures, all-caps Ginto Nord, white and Blurple 12px buttons
+- [**Duolingo**](design-md/duolingo/DESIGN.md) - Language learning. Feather Green, bold rounded type, tactile 12px buttons with solid lip shadows
 - [**Ghost**](design-md/ghost/DESIGN.md) - Open-source publishing. Bold Inter, white, slate and navy bands, small black 6px buttons
 - [**HP**](https://getdesign.md/hp/design-md) - PC and printer maker. Pure white canvas, HP Electric Blue signal CTA, geometric Forma DJR Micro, blue chevron decorations
 - [**IBM**](https://getdesign.md/ibm/design-md) - Enterprise technology. Carbon design system, structured blue palette
