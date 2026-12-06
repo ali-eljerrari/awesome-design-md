@@ -232,6 +232,7 @@ You can [request a DESIGN.md](https://getdesign.md/request) for specific website
 - [**Threads**](design-md/threads/DESIGN.md) - Social app by Meta. Monochrome content-first shell, black pill buttons, hairline post rows
 - [**Uber**](https://getdesign.md/uber/design-md) - Mobility platform. Bold black and white, tight type, urban energy
 - [**Vodafone**](https://getdesign.md/vodafone/design-md) - Global telecom brand. Monumental uppercase display, Vodafone Red chapter bands
+- [**Wikipedia (Android app)**](design-md/wikipedia-android/DESIGN.md) - Extracted from the APK. Four reading themes (Light, Sepia, Dark, Black) on one semantic palette, progressive blue #3366cc, system type
 - [**WIRED**](https://getdesign.md/wired/design-md) - Tech magazine. Paper-white broadsheet density, custom serif, ink-blue links
 
 ### Enterprise & Consulting
