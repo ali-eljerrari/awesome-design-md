@@ -226,6 +226,7 @@ You can [request a DESIGN.md](https://getdesign.md/request) for specific website
 - [**Pinterest**](https://getdesign.md/pinterest/design-md) - Visual discovery platform. Red accent, masonry grid, image-first
 - [**PlayStation**](https://getdesign.md/playstation/design-md) - Gaming console retail. Three-surface channel layout, cyan hover-scale interaction
 - [**SpaceX**](https://getdesign.md/spacex/design-md) - Space technology. Stark black and white, full-bleed imagery, futuristic
+- [**Speedtest by Ookla (Android app)**](design-md/speedtest-android/DESIGN.md) - Extracted from the APK. Near-black navy, Ookla cyan accent, neon gradient GO button and gauge, Montserrat with Gauge Mono readings
 - [**Spotify**](https://getdesign.md/spotify/design-md) - Music streaming. Vibrant green on dark, bold type, album-art-driven
 - [**Suno**](design-md/suno/DESIGN.md) - AI music creation. Near-black listening room, ivory pill buttons, Editorial New serif
 - [**The Verge**](https://getdesign.md/theverge/design-md) - Tech editorial media. Acid-mint and ultraviolet accents, Manuka display type
